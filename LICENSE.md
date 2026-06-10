@@ -1,4 +1,4 @@
-# 
+# Actualizado AI Password Strength Checker extensiones. Con IA en la nube y modelos de aprendizaje profundo — optimizado para el máximo rendimiento.
 
 
 
